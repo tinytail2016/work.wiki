@@ -2,8 +2,13 @@
 * 工具：goland ide
 * pc：  mac
 * 路径： vim .bash_profile
-* * 1. * * 1.    export GOROOT=/usr/local/go
-* * 1. * * 1.    export GOPATH=/Users/wanli/go/third:/Users/wanli/go/work
-* * 1. * * 1.    export GOBIN=$GOROOT/bin
-* * 1. * * 1.    export PATH=$PATH:$GOBIN
+  > export GOROOT=/usr/local/go
+
+  > export GOPATH=/Users/wanli/go/third:/Users/wanli/go/work
+
+  > export GOBIN=$GOROOT/bin
+
+  > export PATH=$PATH:$GOBIN
+***
+
 
